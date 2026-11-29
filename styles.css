@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { font-family: system-ui, sans-serif; margin: 0; background: #1a1025; color: #f5eefc; }
+main { max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; }
+h1 { color: #ff9f1c; margin-bottom: 4px; }
+.sub { color: #cbb8dd; }
+.card { background: #2a1a3d; border: 1px solid #4a2d66; border-radius: 12px; padding: 20px; margin-top: 20px; }
+label { display: block; margin: 12px 0; }
+input, select { width: 100%; padding: 10px; margin-top: 4px; border-radius: 8px; border: 1px solid #6b4a8a; background: #1a1025; color: #f5eefc; font-size: 16px; }
+button { background: #ff9f1c; color: #1a1025; border: 0; border-radius: 8px; padding: 12px 20px; font-size: 16px; font-weight: 700; cursor: pointer; margin-top: 8px; }
+button:hover { background: #ffb84d; }
+h3 { color: #ff9f1c; margin-top: 24px; }
+.outfit { background: #1a1025; border: 1px solid #4a2d66; border-radius: 8px; padding: 12px; margin: 8px 0; }
+.outfit b { color: #ffb84d; }
+.note { color: #cbb8dd; font-size: 14px; }
