@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HauntPlan — Halloween Party Planner</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+  <h1>HauntPlan</h1>
+  <p class="sub">Kiroween 2026 · Costume Contest track. Plan a Halloween party: costumes, timeline, decor, music, food and budget — generated in your browser.</p>
+
+  <section class="card">
+    <h2>Your party</h2>
+    <label>Guests
+      <input id="guests" type="number" min="1" max="200" value="10">
+    </label>
+    <label>Budget (your currency, numbers only)
+      <input id="budget" type="number" min="0" value="100">
+    </label>
+    <label>Venue
+      <select id="venue">
+        <option value="home">Home</option>
+        <option value="garden">Garden / backyard</option>
+        <option value="hall">Rented hall</option>
+        <option value="office">Office</option>
+      </select>
+    </label>
+    <label>Theme preference
+      <select id="theme">
+        <option value="classic">Classic spooky</option>
+        <option value="cute">Cute / family friendly</option>
+        <option value="vampire">Vampire</option>
+        <option value="witch">Witch</option>
+        <option value="zombie">Zombie</option>
+        <option value="ghost">Ghost</option>
+      </select>
+    </label>
+    <button id="generate" type="button">Generate my party plan</button>
+  </section>
+
+  <section id="output" class="card" hidden>
+    <h2>Your HauntPlan</h2>
+    <h3>Costume outfits — pick one per guest (3 looks, 4 pieces each)</h3>
+    <div id="costumes"></div>
+    <h3>Party timeline</h3>
+    <ol id="timeline"></ol>
+    <h3>Checklist</h3>
+    <div id="checklist"></div>
+    <h3>Budget allocation</h3>
+    <ul id="budgetOut"></ul>
+    <p class="note">Generic styles only — no brands, shops or invented prices.
+    Budget shares are percentages of the budget you entered.</p>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
